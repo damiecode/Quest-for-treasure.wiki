@@ -13,11 +13,11 @@
  - Run ```npm install --dev webpack webpack-cli webpack-dev-server``` to add webpack dependencies.
  - Run ```npm install copy-webpack-plugin``` 
  - Make sure to create a gitignore file and add the node_modules to avoid so many files when pushing.
- - Next  ```npm install -D babel-loader babel-core @babel/preset-env``` for transpiling the code.
+ - Next  ```npm install -D babel-loader @babel/core @babel/preset-env``` for transpiling the code.
  - Lastly ```npm install phaser``` to get phaser in our project.
 <br>
 
-## Configuring webpack with babel
+## Configuring webpac
 - Create a webpack.config.js file and add the following configuration
   ``` const path = require("path");
       const CopyWebpackPlugin = require("copy-webpack-plugin");
