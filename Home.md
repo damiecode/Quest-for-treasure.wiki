@@ -70,5 +70,5 @@
           contentBase: path.resolve(__dirname, "build")
         }
       };```
-- Note: We are using optimization in the webpack to split the JavaScript files k owing well that Phaser JS has a lot of modules and if loaded in one file it will load very slowly.
+- Note: We are using optimization in the webpack to split the JavaScript files knowing well that Phaser JS has a lot of modules and if loaded in one file it will load very slowly.
 - Lastly, in configuration, Create an Html file and link the JS files to the Html.
