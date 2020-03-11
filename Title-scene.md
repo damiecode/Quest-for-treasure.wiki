@@ -65,3 +65,26 @@ export default class TitleScene extends Phaser.Scene {
 
 The first part is for the game and while the second one is for the options.
 Then the other parts are to design the button and put it in the centre of the screen and also align the text in the centre.
+Now we have to update our index.js file like this:
+```
+
+import Phaser from 'phaser';
+
+import BootScene from './scenes/bootScene';
+import PreloaderScene from './scenes/preloaderScene';
+import TitleScene from './scenes/titleScene';
+
+import config from './config';
+
+const gameConfig = Object.assign(config, {
+  scene: [BootScene, PreloaderScene, TitleScene],
+});
+
+class Game extends Phaser.Game {
+  constructor() {
+    super(gameConfig);
+  }
+}
+
+window.game = new Game();
+```
