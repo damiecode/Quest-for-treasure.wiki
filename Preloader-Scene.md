@@ -102,3 +102,24 @@ export default class PreloaderScene extends Phaser.Scene {
 - remove progress bar when complete
 - load assets needed in our game
 - Start the option scene or go to the title scene
+
+To check if your preloader is working, you have to bring it all together in your entry file. The index.js file you created. Your index.js file should look like this now:
+```
+
+import Phaser from 'phaser';
+
+import BootScene from './scenes/bootScene';
+import PreloaderScene from './scenes/preloaderScene';
+import config from './config';
+
+const gameConfig = Object.assign(config, {
+  scene: [BootScene, PreloaderScene],
+});
+
+class Game extends Phaser.Game {
+  constructor() {
+    super(gameConfig);
+  }
+}
+
+window.game = new Game();
