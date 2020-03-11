@@ -30,3 +30,4 @@ You might be wondering what is this Phaser.AUTO parameter we are passing. It's t
   </body>
 </html>
 ```
+Next still inside the src folder, create a scene folder. This folder is going to hold all our various scenes. In total we will have 5 to 6 scenes. The boot, preloader, options, title and game scene. We might also have the credits scene if we want to but lets move ahead first.
