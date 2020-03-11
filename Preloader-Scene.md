@@ -13,7 +13,7 @@ export default class PreloaderScene extends Phaser.Scene {
   }
 
   preload() {
-    this.add.image(400, 200, 'logo');
+    this.add.image(460, 200, 'logo');
 
     const progressBar = this.add.graphics();
     const progressBox = this.add.graphics();
