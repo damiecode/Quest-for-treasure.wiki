@@ -1,1 +1,0 @@
-[Options scene](https://github.com/damiecode/Quest-for-treasure/wiki/6-Options-scene)
