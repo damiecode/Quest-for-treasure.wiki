@@ -1,5 +1,5 @@
 After adding our background we need to create the platforms for our game. Ideally, these files would be generated with a level editor tool, but you can add more levels to the game by creating your own JSON files!
-Create a folder data inside the src folder. Then create a file, you can name it level0.json. This will contain the level data. your level1.json should look like this:
+Create a folder data inside the src folder. Then create a file, you can name it level1.json. This will contain the level data. your level1.json should look like this:
 level1.json:
 ```
 {
@@ -41,13 +41,14 @@ Subsequently we will be adding more levels to the game.
 After creating the platforms, we want to load them onto the game.
 - Load the level data
 Phaser considers JSON files as another type of asset which can load within the game. Let's load the level data in the preload method:
-
+```
  preload() {
  this.load.json('level:1', './assets/data/level01.json');
     // ...
 };
+```
 Now modify create:
-
+```
 create() {
     //...
     this.loadLevel(this.cache.getJSON('level:1'));
@@ -55,11 +56,12 @@ create() {
 
 loadLevel(data) {
 };
+```
 You can check this works if you add a console.log(data) in ```loadLevel``` –and don't forget to remove it afterwards.
 
 Spawn platform sprites
 Before creating the sprites, we need to load the images that the platforms will use. As usual, we do this in the preload method:
-
+```
 preload() {
     // ...
     this.load.image('ground', './assetsimages/ground.png');
@@ -69,8 +71,9 @@ preload() {
     this.load.image('grass:2x1', './assetsimages/grass_2x1.png');
     this.load.image('grass:1x1', './assetsimages/grass_1x1.png');
 };
+```
 Now let's spawn the platforms. The level JSON file contains a platform property with an Array of the info necessary to spawn the platforms: their position, and the image. So we just need to iterate over this Array and add new sprites to the game world:
-
+```
 loadLevel(data) {
     // spawn all platforms
     data.platforms.forEach(this.spawnPlatform, this);
@@ -79,6 +82,7 @@ loadLevel(data) {
 spawnPlatform(platform) {
     this.add.sprite(platform.x, platform.y, platform.image);
 };
+```
 If you are thinking about why we are splitting this into different methods, it's because loadLevel will become very crowded in the following steps.
 
 Refresh your browser and you should see our platform sprites!
