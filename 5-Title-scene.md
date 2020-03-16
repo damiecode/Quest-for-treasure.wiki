@@ -65,6 +65,7 @@ export default class Button extends Phaser.GameObjects.Container {
 ```
 
 Now we have to update our index.js file like this:
+
 ```
 import Phaser from 'phaser';
 
